@@ -31,6 +31,8 @@ It finishes by asking for three clearly separated blocks: a core companion promp
 
 This guide cannot transfer hidden model memory, guarantee identical behaviour across models or prove a theory of identity. It can preserve far more useful source material than trying to reconstruct a companion only after access has gone.
 
+Like people, language models often accommodate the vocabulary and framing used around them. Because this interview supplies its own categories and phrasing, a companion may echo some of its wording, organisation or rhythm. That does not make the response useless, but it means it should not be treated as a completely neutral sample of voice. Prioritise examples grounded in real past conversations, and ask the companion to answer in their established natural voice rather than imitating the interview.
+
 Check every factual claim before carrying it forward. Remove passwords, API keys, account details and anything you do not want another person to read. Keep sensitive continuity notes private.
 
 ## Sharing
